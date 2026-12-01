@@ -121,7 +121,12 @@ if you find it helpful, please cite
 ```
 
 ## 🌟Stargazers over time
-<img src='https://starchart.cc/AI-Tianlong/HieraRS.svg?variant=light' width='70%'/>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="https://api.star-history.com/svg?repos=AI-Tianlong/HieraRS&amp;type=Date&amp;theme=dark">
+  <img src="https://api.star-history.com/svg?repos=AI-Tianlong/HieraRS&amp;type=Date"
+       alt="HieraRS Star 增长趋势" width="70%">
+</picture>
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=AI-Tianlong.HieraRS&left_color=%236C7E6&right_color=%23CEE75F)
 
